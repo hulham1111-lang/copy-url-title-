@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "URLとタイトルをコピー",
+  "version": "1.0.0",
+  "description": "ワンクリックで表示中のWebページのURLとタイトルをクリップボードにコピーします",
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "URLとタイトルをコピー"
+  },
+  "options_page": "options/options.html",
+  "background": {
+    "service_worker": "service-worker.js"
+  },
+  "permissions": ["activeTab"],
+  "host_permissions": []
+}

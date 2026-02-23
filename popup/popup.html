@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URLとタイトルをコピー</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>URLとタイトルをコピー</h1>
+    <p class="description">表示中のページのURLとタイトルをクリップボードにコピーします。</p>
+    <div class="info" id="pageInfo" aria-live="polite"></div>
+    <button type="button" id="copyBtn" class="copy-btn">URLとタイトルをコピー</button>
+    <p class="feedback" id="feedback" role="status" aria-live="polite"></p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

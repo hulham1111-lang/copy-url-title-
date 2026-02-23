@@ -1,0 +1,70 @@
+body {
+  width: 360px;
+  min-height: 120px;
+  margin: 0;
+  padding: 16px;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.container h1 {
+  font-size: 1.125rem;
+  margin: 0 0 8px 0;
+}
+
+.description {
+  margin: 0 0 12px 0;
+  color: #555;
+  font-size: 0.8125rem;
+}
+
+.info {
+  margin-bottom: 12px;
+  padding: 10px;
+  background: #f5f5f5;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  max-height: 80px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.info .url {
+  color: #0066cc;
+  word-break: break-all;
+}
+
+.copy-btn {
+  width: 100%;
+  padding: 10px 16px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: #fff;
+  background: #1a73e8;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.copy-btn:hover:not(:disabled) {
+  background: #1557b0;
+}
+
+.copy-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+.feedback {
+  margin: 10px 0 0 0;
+  font-size: 0.8125rem;
+  min-height: 1.2em;
+}
+
+.feedback.success {
+  color: #0d8050;
+}
+
+.feedback.error {
+  color: #c5221f;
+}

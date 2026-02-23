@@ -1,0 +1,32 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# Logs & temp
+*.log
+*.tmp
+*.temp
+.cache/
+
+# Node (ビルドツールを使う場合)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# 環境・秘密
+.env
+.env.local
+*.pem
+secrets/
+
+# ビルド成果物（必要に応じて追加）
+# dist/
+# build/
